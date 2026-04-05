@@ -1,0 +1,62 @@
+version: "2"
+type: frontend
+tech_stack:
+  - nextjs
+  - react
+  - tailwindcss
+  - gsap
+  - firebase
+routes:
+  - path: /
+    file: src/app/page.tsx
+    auth_required: false
+    description: Landing page with hero and bento grid
+  - path: /learn
+    file: src/app/learn/page.tsx
+    auth_required: false
+    description: Educational hub for financial resilience
+  - path: /tools
+    file: src/app/tools/page.tsx
+    auth_required: false
+    description: Armory of financial tools
+  - path: /login
+    file: src/app/login/page.tsx
+    auth_required: false
+    description: User authentication page
+  - path: /budget-calculator
+    file: src/app/budget-calculator/page.tsx
+    auth_required: false
+    description: Dynamic runway and expense calculator
+features:
+  - name: User Authentication
+    description: Login with email and password with demo bypass
+    files:
+      - src/app/login/page.tsx
+      - src/utils/firebase/config.ts
+    entry_route: /login
+    user_interactions:
+      - Fill Grid ID (email) field
+      - Fill Passphrase (password) field
+      - Click 'Initialize Session' button
+      - Observe redirect to /learn after 'ACCESS_GRANTED'
+    api_calls: []
+    auth_required: false
+  - name: Budget Calculator
+    description: Calculate annual runway and monthly savings
+    files:
+      - src/app/budget-calculator/page.tsx
+    entry_route: /budget-calculator
+    user_interactions:
+      - Fill Monthly Capital Inflow
+      - Fill Fixed Hardware Expenses
+      - Fill Variable Tools
+      - Click 'Add Custom Expense Row' to add more expenses
+      - Fill custom expense name and amount
+      - Click 'Execute Calculation'
+      - Observe 'READY TO BUILD' or 'CRITICAL DEFICIT' verdict
+    api_calls: []
+    auth_required: false
+known_limitations:
+  - issue: GSAP animations may occasionally lag in concurrent test environments
+    location: src/app/page.tsx
+    impact: Minor visual stuttering during stress tests

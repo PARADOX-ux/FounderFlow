@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Learn | BrokeToBuild</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed-dim": "#b1ceb2",
+                        "on-surface-variant": "#e0bfba",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#d7c4a4",
+                        "on-primary-container": "#ffded9",
+                        "surface-bright": "#3a3939",
+                        "surface": "#131313",
+                        "surface-container-highest": "#353534",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-container": "#a0bca1",
+                        "primary": "#ffb4a9",
+                        "on-tertiary-fixed-variant": "#52452d",
+                        "on-surface": "#e5e2e1",
+                        "primary-container": "#b83a2d",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e5e2e1",
+                        "outline": "#a78a86",
+                        "outline-variant": "#59413e",
+                        "surface-container": "#201f1f",
+                        "on-error": "#690005",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#ad3226",
+                        "on-primary-fixed-variant": "#8b1911",
+                        "surface-tint": "#ffb4a9",
+                        "surface-variant": "#353534",
+                        "on-tertiary-fixed": "#241a06",
+                        "on-secondary-fixed": "#08200e",
+                        "tertiary-fixed": "#f4e0bf",
+                        "on-primary-fixed": "#410000",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary": "#690001",
+                        "secondary-fixed": "#cdeacd",
+                        "on-secondary": "#1d3622",
+                        "tertiary-container": "#73654a",
+                        "on-tertiary": "#3a2f18",
+                        "background": "#131313",
+                        "secondary-container": "#334d37",
+                        "primary-fixed": "#ffdad5",
+                        "secondary": "#b1ceb2",
+                        "on-background": "#e5e2e1",
+                        "surface-dim": "#131313",
+                        "tertiary": "#d7c4a4",
+                        "on-tertiary-container": "#f7e3c2",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary-fixed-variant": "#334d37"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .neo-analog-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .ghost-border {
+            border: 1px solid rgba(167, 138, 134, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0B0B0B]/80 backdrop-blur-xl">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<div class="text-2xl font-black tracking-tighter text-[#DCC9A9] uppercase font-headline">
+                BrokeToBuild
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-['Space_Grotesk'] font-bold tracking-tight">
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">Home</a>
+<a class="text-[#DCC9A9] border-b-2 border-[#B83A2D] pb-1" href="#">Learn</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">Tools</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">Community</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="px-5 py-2 text-sm font-bold uppercase tracking-widest text-[#DCC9A9] hover:bg-[#2A2A2A] transition-all duration-300">Login</button>
+<button class="bg-[#B83A2D] text-on-primary px-6 py-2 rounded-lg font-bold uppercase tracking-widest text-sm hover:scale-95 transition-transform duration-100 ease-out">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-7xl mx-auto">
+<!-- Hero Header -->
+<header class="mb-24">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="text-primary-container font-label text-xs font-bold uppercase tracking-[0.3em] mb-4 block">Knowledge Ecosystem</span>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-none text-tertiary">
+                        RECODE <br/>YOUR REALITY.
+                    </h1>
+</div>
+<div class="md:max-w-xs text-[#DCC9A9]/60 border-l border-[#DCC9A9]/10 pl-6 pb-2">
+<p class="text-sm font-medium leading-relaxed">
+                        The traditional education system was designed to create workers. Our hub is designed to build architects of the new economy.
+                    </p>
+</div>
+</div>
+</header>
+<!-- Search & Filter Bar -->
+<section class="mb-16 bg-surface-container-low p-2 rounded-xl flex flex-wrap gap-2">
+<div class="flex-1 min-w-[300px] relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-tertiary-fixed rounded-lg pl-12 py-3 text-[#DCC9A9] placeholder-[#DCC9A9]/30" placeholder="Search for skills, mindset, or tactics..." type="text"/>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-2 md:pb-0">
+<button class="px-6 py-3 bg-surface-container-high text-tertiary-fixed text-xs font-bold uppercase tracking-widest rounded-lg whitespace-nowrap">All Topics</button>
+<button class="px-6 py-3 hover:bg-surface-container-high text-on-surface-variant text-xs font-bold uppercase tracking-widest rounded-lg whitespace-nowrap transition-colors">Curriculum</button>
+<button class="px-6 py-3 hover:bg-surface-container-high text-on-surface-variant text-xs font-bold uppercase tracking-widest rounded-lg whitespace-nowrap transition-colors">Workshops</button>
+<button class="px-6 py-3 hover:bg-surface-container-high text-on-surface-variant text-xs font-bold uppercase tracking-widest rounded-lg whitespace-nowrap transition-colors">Recordings</button>
+</div>
+</section>
+<!-- Financial Foundations (Bento Grid) -->
+<section class="mb-24">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-2xl font-bold tracking-tight text-tertiary flex items-center gap-3">
+<span class="w-8 h-[2px] bg-primary-container"></span>
+                    Financial Foundations
+                </h2>
+<a class="text-xs font-bold uppercase tracking-widest text-[#DCC9A9]/40 hover:text-primary-container transition-colors" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Featured Card -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-xl bg-surface-container-low">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent z-10"></div>
+<img alt="Cryptographic textures and financial charts" class="w-full h-[400px] object-cover group-hover:scale-105 transition-transform duration-700" data-alt="close-up of digital financial data screens with abstract geometric patterns and deep amber lighting in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT4r5tMm2IQNZsclSfPrC6qCBVKWMp08rRkWHOXHJX2pPDnVoquABkQbIad0mkSvjwIOEh2bFNRBs0E3NePT1RFDrZ0VP3R9syIERc70ED7zV08Uf2kXIyJLPxRY_R8UtZoyHoX1Q9FY2_mLPynviMkr7iNuMwTG8xvrnKyBhT9aNioRg0mPICRqxk7nSKXoAq0-58JMpwBkfDHWHliXXz8EinBfg5R9Pa8k51g0GAAO8i-_ZUwDjTx_rDshvS75zSIJJnKgoAdzEe"/>
+<div class="absolute bottom-0 left-0 p-8 z-20 w-full">
+<div class="flex items-center gap-3 mb-4">
+<span class="px-2 py-1 bg-secondary-container/20 text-secondary-fixed-dim text-[10px] font-bold uppercase tracking-tighter rounded border border-secondary-fixed-dim/20">Masterclass</span>
+<span class="text-[#DCC9A9]/40 text-[10px] font-bold uppercase tracking-widest">12 Lessons • 4 Hours</span>
+</div>
+<h3 class="font-headline text-3xl font-bold text-tertiary mb-2">The Sovereign Ledger: Beyond Modern Banking</h3>
+<p class="text-[#DCC9A9]/60 max-w-lg text-sm leading-relaxed mb-6">Deconstruct the mechanics of currency, debt cycles, and the emerging decentralized landscape.</p>
+<button class="bg-[#B83A2D] text-on-primary px-8 py-3 rounded-lg font-bold uppercase tracking-widest text-xs hover:bg-[#A32F24] transition-colors">Enter Module</button>
+</div>
+</div>
+<!-- Secondary Foundation Cards -->
+<div class="flex flex-col gap-6">
+<div class="bg-surface-container-high p-6 rounded-xl ghost-border hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-primary-container text-4xl">account_balance</span>
+<span class="text-[10px] font-bold text-[#DCC9A9]/40 uppercase tracking-widest">Level 01</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-tertiary mb-2">Debt As Leverage</h4>
+<p class="text-xs text-[#DCC9A9]/50 leading-relaxed group-hover:text-[#DCC9A9]/80 transition-colors">Learn how the wealthy use credit to build empires while others use it to build cages.</p>
+</div>
+<div class="bg-surface-container-high p-6 rounded-xl ghost-border hover:bg-surface-container-highest transition-colors cursor-pointer group">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-primary-container text-4xl">monitoring</span>
+<span class="text-[10px] font-bold text-[#DCC9A9]/40 uppercase tracking-widest">Level 02</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-tertiary mb-2">Asset Allocation 101</h4>
+<p class="text-xs text-[#DCC9A9]/50 leading-relaxed group-hover:text-[#DCC9A9]/80 transition-colors">A brutalist approach to diversification in an era of high volatility.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Modern Income Skills (Asymmetric Grid) -->
+<section class="mb-24">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-2xl font-bold tracking-tight text-tertiary flex items-center gap-3">
+<span class="w-8 h-[2px] bg-primary-container"></span>
+                    Modern Income Skills
+                </h2>
+<div class="flex gap-4">
+<button class="p-2 border border-[#DCC9A9]/10 rounded-full hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-sm">west</span></button>
+<button class="p-2 border border-[#DCC9A9]/10 rounded-full hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-sm">east</span></button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Skill Card 01 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden group">
+<div class="h-48 overflow-hidden">
+<img alt="Code on a screen" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-500" data-alt="close-up of complex source code on a dark monitor with neon terminal green accents and shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYgCPKokSW_t4nMjBihlfjksnjZvfUsxNSUoSJJ69DKfdWKWLJj1M0W0SLL7xH-RruJh-zPDT1UEzJ1suFpDNQegM6x0qqQEMAC2fdxdU2bsk818Mn4yzBkFyzTG7dVHstjLNZE4jznPQ6R-L2JcW2eKiZAuynWZKNiJEV3NiwkDdT1f86sgYDJsZHyGahaeB91vKxPmzQG-Tz3sbdGmIciE12_pHF3I5iRUAUQ7PucZxgdyoNvLNwPmODLUvHYEx_kMjMy_HcCL4y"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-2 block">Engineering</span>
+<h4 class="font-headline text-lg font-bold text-tertiary mb-4">Full-Stack Sovereignty</h4>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">React</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">Node</span>
+</div>
+<button class="w-full py-3 border border-[#DCC9A9]/10 text-xs font-bold uppercase tracking-widest text-tertiary hover:bg-tertiary hover:text-surface transition-all">Start Coding</button>
+</div>
+</div>
+<!-- Skill Card 02 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden group">
+<div class="h-48 overflow-hidden">
+<img alt="Graphic design elements" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-500" data-alt="minimalist typography and architectural layout design elements on a dark grey background with clean geometric lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPrzu7hKzd-rYAfqWNurJf3Wl0d1pUmP3bwRTJO3uJQtXEaFIv0JvuuCBhi4HRTJ6gJo9ity1d1MepZnqC8xjNmNf8tMaEEhBgJToUX8dpy7egubNztkV-w3NgeVkxwhjsiACFTu4KoszZBUT5CeBwI-OjJUN50c-GI5Dg7kO-3gWJV03zcolH-HGgoIT2i0bXK1omhc6o57Zo9FtZMibDMMfL_8HE_7mqc0Rca8BT-aSSpT25NGk3bcuIzOxyQYc7iLaCLyJX1Xba"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-2 block">Design</span>
+<h4 class="font-headline text-lg font-bold text-tertiary mb-4">The Brutalist Brand</h4>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">UI/UX</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">Figma</span>
+</div>
+<button class="w-full py-3 border border-[#DCC9A9]/10 text-xs font-bold uppercase tracking-widest text-tertiary hover:bg-tertiary hover:text-surface transition-all">Start Designing</button>
+</div>
+</div>
+<!-- Skill Card 03 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden group">
+<div class="h-48 overflow-hidden">
+<img alt="Consultation meeting" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-500" data-alt="two people having an intense professional conversation in a dimly lit modern office with large windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdiUGZTxy_r9-4Mj1Gu1ladqwvxBrh1-GYpvaZGQWpTt65s52pNOSw-uOSImriGXHjpRxm8vUMtZ3puzxc2evf6b993Wejt4Cowy6La2uZYX2upqPcJndT2RkycUEDdC78sVDklXc9xkPYj1IzPJ5pzb26q1g03r-u_pTePSHqKU5Q-b-tBDXTLRvLTmKMCuW65C2K5IeuQ5M_HyuVZ4XRGbPTh4Ltm-4UlhJ_dAFzW1s8no6_4AYuAUISflGI-HNUdl51SSnwjEnD"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-2 block">Sales</span>
+<h4 class="font-headline text-lg font-bold text-tertiary mb-4">High-Ticket Psychology</h4>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">Persuasion</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">Negotiation</span>
+</div>
+<button class="w-full py-3 border border-[#DCC9A9]/10 text-xs font-bold uppercase tracking-widest text-tertiary hover:bg-tertiary hover:text-surface transition-all">Start Selling</button>
+</div>
+</div>
+<!-- Skill Card 04 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden group">
+<div class="h-48 overflow-hidden">
+<img alt="Digital marketing charts" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-500" data-alt="dynamic close-up of digital marketing performance analytics and graphs on a high-resolution display with deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6wjlKlfLY0Gt8xC0aqrJ54oYVR82ikDevUwVutvVRKFAAxVe6dsQtGodNBLqD_cMmBkZlan1i89kXKg9dUqzgNJ045sUftvrKJtpF0iY_8-YhxPKhJcFnLo45SBXWoT9MqvpFTwA7g6xNMLpnLOsSoWkVUcZE97kdITenhMRYUOeOFQ8CATR1Ibo5q-cqm-dblRUt7Tj_65XIhPLxFQnGlwqsDBFG-IHCUrIBgJeAx4tEw96ql2PSBJu29mgycE488P_FnEu6FDgR"/>
+</div>
+<div class="p-6">
+<span class="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-2 block">Growth</span>
+<h4 class="font-headline text-lg font-bold text-tertiary mb-4">Attention Arbitrage</h4>
+<div class="flex items-center gap-2 mb-6">
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">SEO</span>
+<span class="px-2 py-0.5 bg-surface-container-highest text-[#DCC9A9]/60 text-[9px] font-bold uppercase rounded">Ads</span>
+</div>
+<button class="w-full py-3 border border-[#DCC9A9]/10 text-xs font-bold uppercase tracking-widest text-tertiary hover:bg-tertiary hover:text-surface transition-all">Start Growing</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Building the Mindset (Layered Texture Section) -->
+<section class="relative bg-surface-container-high rounded-3xl overflow-hidden p-8 md:p-16 mb-24">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<img alt="Mountains" class="w-full h-full object-cover" data-alt="abstract monochromatic silhouette of rugged mountain peaks under a starry night sky with heavy film grain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABS-ESsq8KqaIwy1HNjDGdE_efV9c0MANLlPVaAQ2GRr3pFAhGOFNjw4JzekN_iybpHJcYUPhWk7YgT6Ws5tbnqP9usiAtnUfWJ6zuvZuN2AIM3wqpkw3NKUF-nujSdAQ4-6Fdp09mzWyzfZMNMSEvy_fCatjJ6q0T5UZlzb_1n8p_O2DHUoIME_BNRaNSh9sIBafrakv0DtaAXgnmdjACCA5giG_bcIPVJ0oBBAD1BoWoIcBCs03p3jsvSFLe-0q1GCjqm_HLO9mG"/>
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="text-primary-container font-label text-xs font-bold uppercase tracking-[0.3em] mb-6 block">The Inner Engine</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-tertiary mb-8">Building the Mindset of a Builder.</h2>
+<div class="space-y-6">
+<div class="flex gap-6 group cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg bg-surface-container-lowest flex items-center justify-center border border-[#DCC9A9]/10 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary-container">psychology</span>
+</div>
+<div>
+<h5 class="font-headline text-lg font-bold text-tertiary mb-1">Stoic Resilience for Founders</h5>
+<p class="text-sm text-[#DCC9A9]/50 leading-relaxed">Navigating the 'Trough of Sorrow' without losing your vision or your mind.</p>
+</div>
+</div>
+<div class="flex gap-6 group cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg bg-surface-container-lowest flex items-center justify-center border border-[#DCC9A9]/10 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary-container">timer</span>
+</div>
+<div>
+<h5 class="font-headline text-lg font-bold text-tertiary mb-1">The High-Performance Protocol</h5>
+<p class="text-sm text-[#DCC9A9]/50 leading-relaxed">Deep work, recovery cycles, and the chemistry of intense focus.</p>
+</div>
+</div>
+<div class="flex gap-6 group cursor-pointer">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg bg-surface-container-lowest flex items-center justify-center border border-[#DCC9A9]/10 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary-container">terminal</span>
+</div>
+<div>
+<h5 class="font-headline text-lg font-bold text-tertiary mb-1">Antifragile Systems</h5>
+<p class="text-sm text-[#DCC9A9]/50 leading-relaxed">Designing your life so that shocks make you stronger, not weaker.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community CTA -->
+<section class="text-center py-16 bg-surface-container-low rounded-2xl border border-dashed border-[#DCC9A9]/10">
+<h3 class="font-headline text-3xl font-bold text-tertiary mb-4">Missing a Skill?</h3>
+<p class="text-[#DCC9A9]/50 max-w-lg mx-auto mb-8">Suggest a topic or join our weekly transmission for the latest tactical breakdowns.</p>
+<form class="max-w-md mx-auto flex gap-2">
+<input class="flex-1 bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary-container rounded-lg px-4 py-3 text-sm text-[#DCC9A9]" placeholder="rebel@broketobuild.com" type="email"/>
+<button class="bg-tertiary text-surface px-6 py-3 rounded-lg font-bold uppercase tracking-widest text-xs hover:bg-[#B83A2D] hover:text-white transition-all">Join</button>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#DCC9A9]/10 bg-[#0B0B0B]">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="text-lg font-bold text-[#DCC9A9] font-headline">BROKETOBUILD</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest text-[#DCC9A9]/40">© 2024 BROKETOBUILD. THE REBELLION IS HERE.</span>
+</div>
+<div class="flex gap-8">
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Terms</a>
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Privacy</a>
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Twitter</a>
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Discord</a>
+<a class="font-['Manrope'] text-xs uppercase tracking-widest text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+</body></html>

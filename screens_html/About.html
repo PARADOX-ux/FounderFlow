@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About | BrokeToBuild</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed-dim": "#b1ceb2",
+                        "on-surface-variant": "#e0bfba",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#d7c4a4",
+                        "on-primary-container": "#ffded9",
+                        "surface-bright": "#3a3939",
+                        "surface": "#131313",
+                        "surface-container-highest": "#353534",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-container": "#a0bca1",
+                        "primary": "#ffb4a9",
+                        "on-tertiary-fixed-variant": "#52452d",
+                        "on-surface": "#e5e2e1",
+                        "primary-container": "#b83a2d",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e5e2e1",
+                        "outline": "#a78a86",
+                        "outline-variant": "#59413e",
+                        "surface-container": "#201f1f",
+                        "on-error": "#690005",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#ad3226",
+                        "on-primary-fixed-variant": "#8b1911",
+                        "surface-tint": "#ffb4a9",
+                        "surface-variant": "#353534",
+                        "on-tertiary-fixed": "#241a06",
+                        "on-secondary-fixed": "#08200e",
+                        "tertiary-fixed": "#f4e0bf",
+                        "on-primary-fixed": "#410000",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary": "#690001",
+                        "secondary-fixed": "#cdeacd",
+                        "on-secondary": "#1d3622",
+                        "tertiary-container": "#73654a",
+                        "on-tertiary": "#3a2f18",
+                        "background": "#131313",
+                        "secondary-container": "#334d37",
+                        "primary-fixed": "#ffdad5",
+                        "secondary": "#b1ceb2",
+                        "on-background": "#e5e2e1",
+                        "surface-dim": "#131313",
+                        "tertiary": "#d7c4a4",
+                        "on-tertiary-container": "#f7e3c2",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary-fixed-variant": "#334d37"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0B0B0B;
+            color: #DCC9A9;
+            font-family: 'Manrope', sans-serif;
+        }
+        .neo-analog-glow {
+            text-shadow: 0 0 20px rgba(184, 58, 45, 0.3);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0B0B0B]/80 backdrop-blur-xl">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<div class="text-2xl font-black tracking-tighter text-[#DCC9A9] uppercase font-headline">
+                BrokeToBuild
+            </div>
+<div class="hidden md:flex gap-8 items-center font-headline font-bold tracking-tight">
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">Home</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">Learn</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">Tools</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors" href="#">Community</a>
+<a class="text-[#DCC9A9] border-b-2 border-[#B83A2D] pb-1" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#DCC9A9]/60 font-headline font-bold uppercase tracking-widest text-xs hover:text-[#DCC9A9] transition-all">Login</button>
+<button class="bg-[#B83A2D] text-white px-6 py-2 rounded-lg font-headline font-bold uppercase tracking-widest text-xs active:scale-95 duration-100 ease-out hover:bg-[#2A2A2A] transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-7xl mx-auto">
+<!-- Hero: The Manifesto -->
+<header class="mb-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-end">
+<div class="md:col-span-8">
+<span class="font-label text-xs uppercase tracking-[0.4em] text-primary-container font-bold mb-4 block">Manifesto 001</span>
+<h1 class="font-headline text-6xl md:text-8xl font-black leading-[0.9] tracking-tighter uppercase text-[#DCC9A9]">
+                        STOP WAITING.<br/>
+<span class="text-primary-container">START BUILDING.</span>
+</h1>
+</div>
+<div class="md:col-span-4 border-l border-tertiary/10 pl-8 pb-4">
+<p class="font-body text-lg text-tertiary/80 leading-relaxed">
+                        The current system is designed to keep you in debt. We are here to dismantle the myth of the "struggling student" and replace it with the "sovereign builder." 
+                    </p>
+</div>
+</div>
+</header>
+<!-- Section: Our Why (Bento Layout) -->
+<section class="mb-40">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 bg-surface-container-low p-12 rounded-xl flex flex-col justify-between aspect-video md:aspect-auto">
+<div>
+<span class="material-symbols-outlined text-primary-container text-4xl mb-6" data-icon="breaking_news">breaking_news</span>
+<h2 class="font-headline text-4xl font-bold uppercase tracking-tight mb-6">The Cycle Ends Here</h2>
+<p class="font-body text-xl text-tertiary/70 max-w-xl leading-relaxed">
+                            Education shouldn't be a debt trap. We saw our peers trading their best years for entry-level cubicles to pay off high-interest loans. BrokeToBuild was born to turn skills into equity before you even graduate.
+                        </p>
+</div>
+</div>
+<div class="bg-primary-container p-12 rounded-xl text-white flex flex-col justify-end relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-headline text-6xl font-black mb-2">84%</h3>
+<p class="font-label text-xs uppercase tracking-widest font-bold opacity-80">Students feeling financial dread daily.</p>
+</div>
+<!-- Abstract graphic replacement for 1px line -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-white/5 -rotate-45 translate-x-12 -translate-y-12"></div>
+</div>
+<div class="bg-surface-container-high p-8 rounded-xl flex items-center justify-center">
+<div class="text-center">
+<span class="material-symbols-outlined text-tertiary-fixed text-5xl mb-4" data-icon="construction">construction</span>
+<h4 class="font-headline font-bold uppercase">Build Mode</h4>
+<p class="text-sm opacity-60">Action &gt; Theory</p>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-low p-12 rounded-xl flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<h2 class="font-headline text-3xl font-bold uppercase mb-4">The Rebellion</h2>
+<p class="font-body text-tertiary/70">Building is a form of protest. Creating your own economy is the ultimate act of defiance against a rigid system.</p>
+</div>
+<div class="w-full md:w-64 h-48 bg-surface-container-lowest rounded-lg relative grayscale hover:grayscale-0 transition-all duration-500 overflow-hidden group">
+<img alt="Student working" class="w-full h-full object-cover opacity-50 group-hover:opacity-100 transition-opacity" data-alt="Intense close-up of a young developer focused on a laptop screen in a dimly lit, high-contrast industrial workshop setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOGZ4PsTBlbQzpVJy2bGFA-QNDsT9p38bm7QlrIXBRqztHuNiv2PoB00xa9xhCAaJ9P-Jcexd1tBbjZQLBqsR_uWn-7eBdquWvMRtTZ7pymGZ09ep7Iofnfzp8S2GMYbcgYvtgC_KgLxhdtm9AZp26ej_3Hmoy3Oy1WUA5lzen9v9ARYfEgEdaOrK5jNHxD6XyJdq3vKeoo6JTyZmGr_IaqAkAZ2Pb8-0Jh5ePLmgdTCWuON7C4a4TLHfXR1sczOmQ8053ERtH_tnU"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: The Team (Asymmetric Layout) -->
+<section class="mb-40">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-8">
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter">The Architects</h2>
+<div class="max-w-md">
+<p class="font-body text-tertiary/60 uppercase text-xs tracking-[0.2em] font-bold">We aren't gurus. We are fellow builders who found a way out through code, design, and grit.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<!-- Team Member 1 -->
+<div class="group">
+<div class="aspect-[3/4] bg-surface-container-low rounded-xl mb-6 overflow-hidden relative">
+<img alt="Aryan" class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-700" data-alt="Minimalist moody portrait of a young man with glasses looking directly at camera, soft dramatic shadows, professional editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArMDsiSlti_0yingmu476ZiQN-ysJsJLByXIQhup6AfMiSziam5Y04L7W5yIxZv3t6aJEWC6pkCRngBCA5YH9kuLnwEftUx009Swy15vVcCS2hw6J6AVGpqtwbosYNlIxwhsD5H97eAFKx3UB5szyNQBWEN6OHfB_mqWxc8ARLsrw2bVJ4OSARZcS7556Rl0ZQ4By5E8vqa_NuOrD_i8Bvb1PfFXt7mNysJINrA8HINQVVKZjHmSxCZUMSuLKuA9-WY38_LI4KS1VD"/>
+<div class="absolute bottom-4 left-4 bg-[#B83A2D] text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Engineering</div>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-tight">Aryan K.</h3>
+<p class="text-xs text-tertiary/40 uppercase tracking-widest mb-4">Founder / Lead Dev</p>
+<p class="text-sm text-tertiary/70 leading-relaxed italic">"Built his first SaaS to pay for a semester of engineering. Never looked back."</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group mt-12 md:mt-24">
+<div class="aspect-[3/4] bg-surface-container-low rounded-xl mb-6 overflow-hidden relative">
+<img alt="Riya" class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-700" data-alt="Close-up portrait of a young woman with a sharp expression, professional lighting, dark background, cinematic noir aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB819b3MVVBjfcX46JhSkROHhyrMVQpYpn8lbMgXh4W0SN2PAsAiuaZrX7HHmdnPbzgxaisyocHjfxHQ1iFFFcrJnI_g887wvu6xXwgwtsrr7MTsajl4yma9X6egH2jH02lnXtS82CpNklGVLNd6UnsKmGG_4s9ue9ocOB5KJYNHSft6JHn-cKdMwY1qbNtRvfAUL2Kg2mK2LiyY6YgGt1SEw7LrARIqhRp7PPOBYUG942Ui2zmyjKz9pfQHUj72GJ8CQDhC7RZjp-X"/>
+<div class="absolute bottom-4 left-4 bg-secondary-container text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Product</div>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-tight">Riya S.</h3>
+<p class="text-xs text-tertiary/40 uppercase tracking-widest mb-4">Head of Design</p>
+<p class="text-sm text-tertiary/70 leading-relaxed italic">"Believes that bad UI is a form of institutional violence."</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group">
+<div class="aspect-[3/4] bg-surface-container-low rounded-xl mb-6 overflow-hidden relative">
+<img alt="Ishaan" class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-700" data-alt="Side profile portrait of a man with a beard, deep contemplation, high contrast shadows, sharp focus on eyes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkzug68eXLmg7Nbjf2uN6Ve1PC9XdxWyI6PRwjUA6XpDLrBmuv-1D8ujWgWEV2GLlep-ps-W8dGQzymH3rH7_Z62cnwWrxAJQGRAEgGRmCqbFNlT_yAKkB9RbnO_jyE6yA_sOB2Y_SO8rdPtdpmfPKqJnqb8adZySt8e2RN4vDtrkqVqmLcM56F6V26Ce2fYaaUjIjsr1bbMcd_Rzy-VWh-EkzT0c4VImNkmUmM8GQ2KLwWN-E0GGDeXQ3RiHxOkSN335nYxtGAqOz"/>
+<div class="absolute bottom-4 left-4 bg-tertiary-container text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Community</div>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-tight">Ishaan V.</h3>
+<p class="text-xs text-tertiary/40 uppercase tracking-widest mb-4">Growth Strategy</p>
+<p class="text-sm text-tertiary/70 leading-relaxed italic">"Scale or die. Ishaan ensures the rebellion spreads to every campus in India."</p>
+</div>
+<!-- Team Member 4 -->
+<div class="group mt-12 md:mt-24">
+<div class="aspect-[3/4] bg-surface-container-low rounded-xl mb-6 overflow-hidden relative">
+<img alt="Meera" class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-700" data-alt="Professional woman in a minimalist studio setting, clean lines, muted tones, direct gaze, confident posture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrQ1VHXmFH3LVAk_hPKMs5XGA0WaxSFGsAHslQ9zAdjIWWIugpy3_xQtGlcKPz3MtNr0-th-3E6er47VYRyMSUJVBFlo5MkB2nIseSnk5E3zn-oMPLKJb7uQRAd2womDsGfEY41tEmnw0gI0UU0usxOrg3pPySXzFkSGkp6NBegmlcVYvvsIy-g0HMwuCpnuWcCLQFBNANBoaKyNgdhE37Tcj50PAuKLcHhh3d_cm1kqPa8ODVPEOjkJzr5gZyZJfbLqqHre7hXGXO"/>
+<div class="absolute bottom-4 left-4 bg-[#B83A2D] text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Operations</div>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase tracking-tight">Meera J.</h3>
+<p class="text-xs text-tertiary/40 uppercase tracking-widest mb-4">Ops &amp; Finance</p>
+<p class="text-sm text-tertiary/70 leading-relaxed italic">"The invisible engine keeping the chaos organized."</p>
+</div>
+</div>
+</section>
+<!-- Section: The Future (Roadmap) -->
+<section class="mb-40">
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter mb-16 text-center">The Roadmap</h2>
+<div class="relative space-y-12">
+<!-- Vertical Line (Simulated with div for theme compatibility) -->
+<div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-tertiary/10 hidden md:block"></div>
+<!-- Phase 1 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between gap-8 md:gap-0">
+<div class="md:w-[45%] text-right order-2 md:order-1">
+<h4 class="font-headline text-2xl font-bold uppercase text-primary-container mb-2">Phase 01: Genesis</h4>
+<p class="font-body text-tertiary/60 leading-relaxed">Launching the initial curriculum and community platform. Onboarding the first 1,000 students ready to break the cycle.</p>
+</div>
+<div class="z-10 bg-[#0B0B0B] border border-tertiary/20 w-8 h-8 rounded-full flex items-center justify-center order-1 md:order-2">
+<div class="w-2 h-2 bg-primary-container rounded-full"></div>
+</div>
+<div class="md:w-[45%] order-3"></div>
+</div>
+<!-- Phase 2 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between gap-8 md:gap-0">
+<div class="md:w-[45%] order-2 md:order-1"></div>
+<div class="z-10 bg-[#0B0B0B] border border-tertiary/20 w-8 h-8 rounded-full flex items-center justify-center order-1 md:order-2">
+<div class="w-2 h-2 bg-tertiary rounded-full opacity-30"></div>
+</div>
+<div class="md:w-[45%] text-left order-3">
+<h4 class="font-headline text-2xl font-bold uppercase text-tertiary mb-2">Phase 02: The Forge</h4>
+<p class="font-body text-tertiary/60 leading-relaxed">Introduction of 'Build Guilds'—specialized task forces that work on real-world client projects to generate immediate income.</p>
+</div>
+</div>
+<!-- Phase 3 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between gap-8 md:gap-0">
+<div class="md:w-[45%] text-right order-2 md:order-1">
+<h4 class="font-headline text-2xl font-bold uppercase text-tertiary mb-2">Phase 03: Sovereign</h4>
+<p class="font-body text-tertiary/60 leading-relaxed">Launching the BrokeToBuild Micro-Grant fund. No equity, no interest—just capital for the best student-led builders.</p>
+</div>
+<div class="z-10 bg-[#0B0B0B] border border-tertiary/20 w-8 h-8 rounded-full flex items-center justify-center order-1 md:order-2">
+<div class="w-2 h-2 bg-tertiary rounded-full opacity-30"></div>
+</div>
+<div class="md:w-[45%] order-3"></div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="bg-surface-container-low rounded-2xl p-16 md:p-24 text-center overflow-hidden relative">
+<!-- Decorative circle -->
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl"></div>
+<h2 class="font-headline text-4xl md:text-6xl font-black uppercase mb-8 leading-tight relative z-10">
+                THE SYSTEM WANTS YOU<br/>BROKE. <span class="text-primary-container">PROVE THEM WRONG.</span>
+</h2>
+<button class="bg-[#B83A2D] hover:bg-black hover:text-[#B83A2D] border-2 border-[#B83A2D] text-white px-12 py-5 rounded-xl font-headline font-bold uppercase tracking-[0.2em] text-sm transition-all duration-300 transform active:scale-95 relative z-10">
+                Be Part of the Rebellion
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#DCC9A9]/10 bg-[#0B0B0B]">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-bold text-[#DCC9A9] font-headline uppercase">BrokeToBuild</div>
+<div class="flex flex-wrap justify-center gap-8 font-label text-xs uppercase tracking-widest">
+<a class="text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Terms</a>
+<a class="text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Privacy</a>
+<a class="text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Twitter</a>
+<a class="text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">Discord</a>
+<a class="text-[#DCC9A9]/40 hover:text-[#B83A2D] transition-colors" href="#">GitHub</a>
+</div>
+<div class="font-body text-[10px] uppercase tracking-widest text-[#DCC9A9]/40">
+                © 2024 BROKETOBUILD. THE REBELLION IS HERE.
+            </div>
+</div>
+</footer>
+</body></html>

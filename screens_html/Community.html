@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Community | BrokeToBuild</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed-dim": "#b1ceb2",
+                        "on-surface-variant": "#e0bfba",
+                        "error-container": "#93000a",
+                        "tertiary-fixed-dim": "#d7c4a4",
+                        "on-primary-container": "#ffded9",
+                        "surface-bright": "#3a3939",
+                        "surface": "#131313",
+                        "surface-container-highest": "#353534",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-container": "#a0bca1",
+                        "primary": "#ffb4a9",
+                        "on-tertiary-fixed-variant": "#52452d",
+                        "on-surface": "#e5e2e1",
+                        "primary-container": "#b83a2d",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e5e2e1",
+                        "outline": "#a78a86",
+                        "outline-variant": "#59413e",
+                        "surface-container": "#201f1f",
+                        "on-error": "#690005",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#ad3226",
+                        "on-primary-fixed-variant": "#8b1911",
+                        "surface-tint": "#ffb4a9",
+                        "surface-variant": "#353534",
+                        "on-tertiary-fixed": "#241a06",
+                        "on-secondary-fixed": "#08200e",
+                        "tertiary-fixed": "#f4e0bf",
+                        "on-primary-fixed": "#410000",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary": "#690001",
+                        "secondary-fixed": "#cdeacd",
+                        "on-secondary": "#1d3622",
+                        "tertiary-container": "#73654a",
+                        "on-tertiary": "#3a2f18",
+                        "background": "#131313",
+                        "secondary-container": "#334d37",
+                        "primary-fixed": "#ffdad5",
+                        "secondary": "#b1ceb2",
+                        "on-background": "#e5e2e1",
+                        "surface-dim": "#131313",
+                        "tertiary": "#d7c4a4",
+                        "on-tertiary-container": "#f7e3c2",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary-fixed-variant": "#334d37"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.grainy-bg {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuB_UapOGvmwQ6bQGbDbooFFvFncY1a4Yg85T_JKRJ-XoRICBtMTVg-fshivtXeBsXimD5mVUBD8Z2TG9eo_M0V18r_dhxV8u0oUfMrtDp_yKHOcPkNusZ0T_ZFpQstocv2WgveVNbUfDKA45096JuK7ueg4D4EyZl4bFSwsn7BCU-jeqI75CcjIW-YEbSpWcvx5PzWOrjusvIqFOEglaas7htZkMQkjpwCejAmyhrEL1676FwtpYUvJMMsPQjBbfULr9NIBlhdv5jJN)
+    }</style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0B0B0B]/80 backdrop-blur-xl">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<div class="text-2xl font-black tracking-tighter text-[#DCC9A9] uppercase font-headline">
+                BrokeToBuild
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors font-headline font-bold tracking-tight" href="#">Home</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors font-headline font-bold tracking-tight" href="#">Learn</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors font-headline font-bold tracking-tight" href="#">Tools</a>
+<a class="text-[#DCC9A9] border-b-2 border-[#B83A2D] pb-1 font-headline font-bold tracking-tight" href="#">Community</a>
+<a class="text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-colors font-headline font-bold tracking-tight" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-5 py-2 text-sm font-bold text-[#DCC9A9]/60 hover:text-[#DCC9A9] transition-all uppercase tracking-widest">Login</button>
+<button class="px-6 py-2 bg-primary-container text-on-surface font-bold rounded-lg hover:scale-95 transition-all duration-300 shadow-xl shadow-primary-container/10">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[716px] flex items-center justify-center overflow-hidden px-8">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-30 grayscale" data-alt="Candid high-contrast black and white photography of diverse students collaborating intensely around a laptop in a modern brutalist workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRVFxAPqiANYcqYkAFGhkGFmvexE3yzpZSJY3GpHKi0JOOLaX76G97GZ89xXEEFL1-zYp__Kl9tksdBm859bxpCn7Ex_Zpb9gtplmndK-ORfXfH2e0lDR28A2TMAl3BAffQl_YQR-OJZcCb0t1-72womweXn2VN6QGXOL61xJo2BFAQjmodR6u3CZZCmeAxyaX4gOt9_B0VARmot7UchnNyBgQfus2xn2NDO17GjQAeCqUbK9ZsxZDv91fymuWfZSD-Mw4WKbCNQpA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-5xl text-center">
+<span class="inline-block px-4 py-1 mb-6 text-[10px] font-extrabold tracking-[0.3em] uppercase bg-secondary-container/20 text-secondary-fixed border border-secondary-fixed/20 rounded-full">
+                    The Rebellion is Shared
+                </span>
+<h1 class="font-headline text-6xl md:text-8xl font-black text-tertiary tracking-tighter leading-none mb-8">
+                    YOU DON'T DO THIS <br/> <span class="text-primary-container italic">ALONE.</span>
+</h1>
+<p class="max-w-2xl mx-auto text-xl text-on-surface-variant font-light mb-10 leading-relaxed">
+                    Building something from nothing is hard. Doing it in a vacuum is impossible. Join 12,000+ Indian creators breaking the status quo.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="group relative px-10 py-5 bg-primary-container text-on-surface font-black rounded-xl text-lg hover:scale-95 transition-all duration-300 flex items-center gap-3">
+                        Join the Discord
+                        <span class="material-symbols-outlined">groups</span>
+</button>
+<a class="text-tertiary font-bold tracking-widest uppercase text-sm border-b border-tertiary/20 pb-1 hover:border-primary-container transition-all" href="#chapters">Find a Local Chapter</a>
+</div>
+</div>
+</section>
+<!-- Discord Preview (Glassmorphism Card) -->
+<section class="px-8 py-24 max-w-7xl mx-auto">
+<div class="bg-surface-container-high rounded-3xl overflow-hidden shadow-2xl border border-outline-variant/10 relative">
+<div class="grid md:grid-cols-12 gap-0">
+<div class="md:col-span-4 p-12 bg-surface-container">
+<div class="flex items-center gap-3 mb-12">
+<span class="w-3 h-3 rounded-full bg-secondary shadow-[0_0_15px_rgba(177,206,178,0.5)]"></span>
+<span class="text-xs font-bold tracking-widest uppercase text-secondary">4,281 ONLINE NOW</span>
+</div>
+<h2 class="font-headline text-4xl font-bold text-tertiary mb-6 tracking-tight">Real-time <br/>Resistance.</h2>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">terminal</span>
+<div class="text-sm">
+<p class="font-bold text-tertiary uppercase tracking-tighter">#build-log</p>
+<p class="text-on-surface-variant/60">Share daily progress, get accountability.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">emergency_home</span>
+<div class="text-sm">
+<p class="font-bold text-tertiary uppercase tracking-tighter">#help-desk</p>
+<p class="text-on-surface-variant/60">Stuck on code? Get answers in minutes.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">rocket_launch</span>
+<div class="text-sm">
+<p class="font-bold text-tertiary uppercase tracking-tighter">#demo-day</p>
+<p class="text-on-surface-variant/60">Bi-weekly voice hangouts to pitch.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="md:col-span-8 bg-[#0F0F0F] p-4 flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary-container/5 to-transparent"></div>
+<div class="w-full max-w-2xl bg-[#1C1C1C] rounded-xl border border-white/5 shadow-2xl p-6 transform md:rotate-2">
+<div class="flex items-center gap-2 mb-6 border-b border-white/5 pb-4">
+<div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+<span class="ml-4 text-[10px] font-mono text-white/20 uppercase tracking-[0.2em]">Discord Live Feed</span>
+</div>
+<div class="space-y-4 font-mono text-xs">
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded bg-primary-container/20 flex-shrink-0"></div>
+<div>
+<span class="text-primary-container font-bold">Arjun_Dev</span> <span class="text-white/20 ml-2">Today at 14:02</span>
+<p class="text-tertiary/80 mt-1">Just pushed the first commit for my rust-based CLI tool. Feels good to finally build something for myself.</p>
+</div>
+</div>
+<div class="flex gap-4 p-3 bg-white/5 rounded-lg border-l-2 border-secondary">
+<div class="w-8 h-8 rounded bg-secondary/20 flex-shrink-0"></div>
+<div>
+<span class="text-secondary font-bold">Priya_B</span> <span class="text-white/20 ml-2">Today at 14:05</span>
+<p class="text-tertiary/80 mt-1">@Arjun_Dev massive move! Let me know if you need eyes on the README.</p>
+</div>
+</div>
+<div class="flex gap-4 opacity-50">
+<div class="w-8 h-8 rounded bg-white/10 flex-shrink-0"></div>
+<div>
+<span class="text-white/40 font-bold">System</span> <span class="text-white/10 ml-2">Today at 14:10</span>
+<p class="text-white/20 mt-1 italic">...more building in progress...</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Success Stories: Bento Grid -->
+<section class="px-8 py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
+<div>
+<h2 class="font-headline text-5xl font-black text-tertiary tracking-tighter mb-4 uppercase">Success <br/>Stories</h2>
+<p class="text-on-surface-variant max-w-md">From "Broke" to "Building." Real testimonials from our community members across the country.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-tertiary/20 flex items-center justify-center hover:bg-tertiary hover:text-surface transition-all">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-tertiary/20 flex items-center justify-center hover:bg-tertiary hover:text-surface transition-all">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Story 1 -->
+<div class="md:col-span-2 bg-surface-container-high rounded-3xl p-10 flex flex-col justify-between min-h-[400px] group transition-all hover:bg-surface-container-highest">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-primary-container" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<img class="w-16 h-16 rounded-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Close up portrait of a young Indian entrepreneur with a confident smile against a neutral urban background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9kQHl6V2lOnyrQkFeTH7-ciiGwjsbY_3xJi79YCWpbb3XGke-JE0eHlts_7Y00IiGetWR7dAwn7qr2w3kMD0qx2pTN0SM9dsDAgF9SRTqASQHBA1BOcnOVI0DmRGVKRuEILGoCHVP0n-6BB0zCVZBYPIO7FfUOxFnI_XdoHwsKALDD9QmfGr8PHOrfL0snBIBLwoY77-N7Q80TitNTACIVFIqCBx151Hw4kUB_3qOI4f6knuswydlM-0WIb8INUNnecZbycE4u8TB"/>
+</div>
+<div>
+<p class="text-2xl font-headline font-medium text-tertiary mb-8 leading-snug">
+                                "I was stuck in a dead-end service job. BrokeToBuild didn't just teach me to code; they gave me the network to launch my first micro-SaaS which now pays my rent."
+                            </p>
+<div class="flex items-center justify-between border-t border-outline-variant/20 pt-6">
+<div>
+<p class="font-bold text-tertiary tracking-tight">Vikram Sethi</p>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant/60">Founder, RenderFlow</p>
+</div>
+<span class="px-3 py-1 text-[10px] font-bold border border-secondary text-secondary rounded">MUMBAI</span>
+</div>
+</div>
+</div>
+<!-- Story 2 -->
+<div class="bg-primary-container rounded-3xl p-10 flex flex-col justify-between text-on-surface">
+<p class="text-lg font-body font-bold leading-tight">
+                            "The localized Discord channels changed everything. Found my co-founder during a Delhi meetup. We built our MVP in 48 hours."
+                        </p>
+<div class="mt-8">
+<div class="w-12 h-12 rounded-full bg-white/20 mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="font-bold tracking-tight">Ananya Roy</p>
+<p class="text-xs uppercase tracking-widest opacity-70">UI Engineer, Stealth Startup</p>
+</div>
+</div>
+<!-- Story 3 -->
+<div class="bg-surface-container-lowest rounded-3xl p-10 flex flex-col justify-between border border-outline-variant/10">
+<p class="text-lg font-body text-on-surface-variant leading-tight italic">
+                            "The peer-review system in this community is brutal but honest. It's exactly what I needed to stop making excuses."
+                        </p>
+<div class="mt-8">
+<p class="font-bold text-tertiary tracking-tight">Karthik R.</p>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant/60">Bengaluru Chapter</p>
+</div>
+</div>
+<!-- Story 4 (Image Focus) -->
+<div class="md:col-span-2 relative rounded-3xl overflow-hidden min-h-[300px] group">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-50 group-hover:scale-110 transition-transform duration-700" data-alt="Group of young Indian developers gathered around a whiteboard in a dimly lit, stylish industrial workspace, pointing at complex diagrams" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChBbXzaiWHLMexnkki3i35jwm0PCgOQ1n-1xyqDAPNy7OHWiugnb0gdSoldWzrlq_iUUpfPQOSdjpq610GUGwTbeCt-s_jzypJpzZQjPUJ4x4zHGyzi0t_sancCcaYwWvp2AaNMib9bJKiuOLyGEvqoNR3_qzKhfbfDzq8lbSOgfwFkx0z8nzzvpQlLlIgTM7xKab50_dDEdWg2L9aGGoYbUiV-dhkA7H4E1mNARS4hIeCStprOPuh9deYaNCPjKOq_chdCH0LeLQL"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest to-transparent p-10 flex items-center">
+<h3 class="font-headline text-3xl font-black text-tertiary uppercase leading-none tracking-tighter">
+                                JOIN THE <br/> <span class="text-primary-container">UNSTOPPABLE.</span>
+</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Local Chapters -->
+<section class="px-8 py-24 max-w-7xl mx-auto" id="chapters">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl font-bold text-tertiary tracking-tight mb-4 uppercase">Find Your Tribe</h2>
+<p class="text-on-surface-variant uppercase tracking-widest text-xs">Offline Meetups • Local Support • Growth Pods</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Delhi -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" data-alt="Cinematic street photography of New Delhi at night with neon lights and bustling city life, stylized with high contrast and deep blacks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE9KSjH1mIo94VCJG6kTF3UPUosF0IUPMiJeCCRUJxd-_OioVC_hT5Lw924dVaa73nbiUgfvT_pSVZrK4j8pg0LQauTXZq33v8RhkHNfJGoQ1ccHzh45CnGQJJ4X_ZQbcS7poeSqJWB79QQj1HsGfdpUd2B590QLl40G6qhaar_ErQPuZx3v4l0WADSPHV-fV2XWltkdr6EAU5pvoVdsM9OKTgRcMWRUItBhhtFYIujo9mId2QlxhYC651owXFq-xSuR4gNBvgaywm"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0B0B0B] via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h4 class="font-headline text-2xl font-bold text-tertiary uppercase">Delhi</h4>
+<p class="text-xs font-bold text-primary-container tracking-[0.2em] uppercase">2.4k Builders</p>
+</div>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed opacity-60 group-hover:opacity-100 transition-opacity">
+                        Weekly co-working sessions at Hauz Khas. Intense whiteboard sessions and late-night paratha runs.
+                    </p>
+</div>
+<!-- Mumbai -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" data-alt="Dramatic view of the Mumbai skyline and the sea bridge at sunset with warm orange glow contrasting against deep blue shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT1zNHlPLDDNINVMwhdNYLU6N1jNZGMSbuiy2isLxh00hLc2ZXo2YXi3HfcbmDKRm8tuO52iKYRXFwn_9K9Lne0epIGraw2hzsw4SVHghyB_zYYinT8Wc8ZbAJgaS02quHcxRTLuhBOFGyuSQh1_MgemzrLogUl5UK2LoYxpBwsB9BH02c0kWAkM8D58g6IOL5A4eF8lSWwGZQczJbXlqZ_ZVOsqzTxKSPKIab9-WVKRanm9N-Qv-a8N5KCz973sm3zp4TpU5PtkOQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0B0B0B] via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h4 class="font-headline text-2xl font-bold text-tertiary uppercase">Mumbai</h4>
+<p class="text-xs font-bold text-primary-container tracking-[0.2em] uppercase">3.1k Builders</p>
+</div>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed opacity-60 group-hover:opacity-100 transition-opacity">
+                        FinTech and SaaS-heavy pod. Bi-monthly meetups at Bandra. High-speed networking and funding prep.
+                    </p>
+</div>
+<!-- Bengaluru -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" data-alt="Technological aesthetic of Bengaluru at night, focusing on a modern corporate park with glowing glass facades and greenery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCibmJP04LlPv-B25mnbYApz2lmNCdb5QpcP5lAAtL0NfcouMQ3yy9WqcmUX4qXAzQuu5TkrTWAEo1w4PHR5YFNpKtM_CgclHZsdHH2il_slwItTPk063U3_rkVeND4G9hoKYrEOC-yIYwIuuoHMeoR2CRziP7mMMlUXmVORKR1boJcanaQhSy6lBbRRdLYMsl7yt8tKjr26Oc-hHea6JpyYWq3iUM1uBHFS1aqhr3I_xImIEkNOpFQepV9OiT8BX1rVi6eCWC-u5VY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0B0B0B] via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h4 class="font-headline text-2xl font-bold text-tertiary uppercase">Bengaluru</h4>
+<p class="text-xs font-bold text-primary-container tracking-[0.2em] uppercase">5.8k Builders</p>
+</div>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed opacity-60 group-hover:opacity-100 transition-opacity">
+                        The tech heart. Deep-dive dev meetups in Koramangala. Monthly demo nights for the local ecosystem.
+                    </p>
+</div>
+</div>
+<div class="mt-16 p-1 bg-gradient-to-r from-primary-container/20 via-tertiary/20 to-primary-container/20 rounded-2xl">
+<div class="bg-surface-container-lowest rounded-xl p-10 text-center">
+<h3 class="font-headline text-xl font-bold text-tertiary mb-4 uppercase">Don't see your city?</h3>
+<button class="text-primary-container font-black tracking-widest uppercase text-sm hover:underline">Apply to Lead a New Chapter</button>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 bg-[#0B0B0B] relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-tertiary/20 to-transparent"></div>
+<div class="max-w-4xl mx-auto px-8 text-center">
+<h2 class="font-headline text-5xl md:text-7xl font-black text-tertiary tracking-tighter mb-12 uppercase leading-none">
+                    Enough <span class="text-on-surface-variant/20 italic">Dreaming.</span> <br/> Start <span class="text-primary-container">Building.</span>
+</h2>
+<button class="px-12 py-6 bg-primary-container text-on-surface font-black rounded-xl text-xl hover:scale-105 transition-all duration-300 shadow-2xl shadow-primary-container/20 inline-flex items-center gap-4">
+                    JOIN THE DISCORD
+                    <span class="material-symbols-outlined">bolt</span>
+</button>
+<p class="mt-8 text-xs font-bold tracking-[0.5em] text-on-surface-variant/40 uppercase">FREE FOREVER. REBELLION MANDATORY.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#DCC9A9]/10 bg-[#0B0B0B]">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-bold text-[#DCC9A9] font-headline uppercase tracking-tighter">BROKETOBUILD</div>
+<div class="flex gap-8 text-[#DCC9A9]/40 font-body text-xs uppercase tracking-widest">
+<a class="hover:text-[#B83A2D] transition-colors" href="#">Terms</a>
+<a class="hover:text-[#B83A2D] transition-colors" href="#">Privacy</a>
+<a class="hover:text-[#B83A2D] transition-colors" href="#">Twitter</a>
+<a class="hover:text-[#B83A2D] transition-colors" href="#">Discord</a>
+<a class="hover:text-[#B83A2D] transition-colors" href="#">GitHub</a>
+</div>
+<div class="font-['Manrope'] text-[10px] uppercase tracking-widest text-[#DCC9A9]/30">
+                © 2024 BROKETOBUILD. THE REBELLION IS HERE.
+            </div>
+</div>
+</footer>
+</body></html>

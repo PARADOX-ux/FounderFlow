@@ -1,0 +1,334 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.root { font-family: var(--font-sans); padding: 16px 0; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--color-border-tertiary); margin-bottom: 20px; flex-wrap: wrap; }
+.tab { padding: 8px 14px; font-size: 13px; font-weight: 500; color: var(--color-text-secondary); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color 0.15s; white-space: nowrap; }
+.tab:hover { color: var(--color-text-primary); }
+.tab.active { color: var(--color-text-primary); border-bottom-color: var(--color-text-primary); }
+.panel { display: none; }
+.panel.active { display: block; }
+.h2 { font-size: 16px; font-weight: 500; margin-bottom: 10px; color: var(--color-text-primary); }
+.h3 { font-size: 14px; font-weight: 500; margin: 14px 0 6px; color: var(--color-text-primary); }
+.p { font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; margin-bottom: 8px; }
+.badge { display: inline-block; font-size: 11px; font-weight: 500; border-radius: 20px; padding: 3px 10px; }
+.badge-purple { background: #EEEDFE; color: #3C3489; }
+.badge-green { background: #E1F5EE; color: #0F6E56; }
+.badge-amber { background: #FAEEDA; color: #854F0B; }
+.badge-coral { background: #FAECE7; color: #712B13; }
+.badge-blue { background: #E6F1FB; color: #185FA5; }
+.divider { border: none; border-top: 1px solid var(--color-border-tertiary); margin: 14px 0; }
+.row { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 8px; }
+.dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
+.card { border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 16px; margin-bottom: 12px; }
+.phase { border-radius: var(--border-radius-lg); padding: 16px; margin-bottom: 12px; border: 1px solid var(--color-border-tertiary); }
+.phase-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 10px; }
+.phase-title { font-size: 15px; font-weight: 500; color: var(--color-text-primary); }
+.product-card { border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 14px; margin-bottom: 10px; }
+.product-head { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 8px; align-items: flex-start; }
+.product-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+.rev-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+.rev-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px; }
+.rev-label { font-size: 11px; color: var(--color-text-tertiary); margin-bottom: 3px; }
+.rev-val { font-size: 15px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 2px; }
+.rev-sub { font-size: 11px; color: var(--color-text-secondary); }
+.pill { font-size: 11px; background: var(--color-background-secondary); color: var(--color-text-secondary); border-radius: 20px; padding: 2px 8px; border: 1px solid var(--color-border-tertiary); display: inline-block; margin: 2px; }
+.user-stage { display: flex; gap: 0; margin: 16px 0; }
+.us-box { flex: 1; text-align: center; padding: 10px 6px; border: 1px solid var(--color-border-tertiary); font-size: 11px; }
+.us-box:first-child { border-radius: var(--border-radius-md) 0 0 var(--border-radius-md); }
+.us-box:last-child { border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; }
+.us-age { font-weight: 500; font-size: 12px; color: var(--color-text-primary); margin-bottom: 3px; }
+.us-label { color: var(--color-text-tertiary); font-size: 11px; }
+.arrow-col { display: flex; align-items: center; color: var(--color-text-tertiary); font-size: 14px; padding: 0 2px; flex-shrink: 0; }
+</style>
+
+<div class="root">
+<div class="tabs">
+  <div class="tab active" onclick="switchTab('vision')">The big vision</div>
+  <div class="tab" onclick="switchTab('products')">Product layers</div>
+  <div class="tab" onclick="switchTab('revenue')">Revenue model</div>
+  <div class="tab" onclick="switchTab('phases')">Build phases</div>
+  <div class="tab" onclick="switchTab('moat')">The moat</div>
+</div>
+
+<div class="panel active" id="panel-vision">
+  <div class="h2">What BrokeToBuild actually is — the big picture</div>
+  <p class="p">Not a course site. Not a community. Not a tool. It's the financial operating system for every Indian aged 18-25 who was never taught how money works — and wants to build their way out.</p>
+
+  <div class="card" style="border-color:#7F77DD">
+    <div style="font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:8px">The core insight</div>
+    <div class="p" style="margin:0">There's a 7 year window — 18 to 25 — where a person's entire financial future gets shaped. In India, nobody fills that window with anything useful. Schools don't. Parents can't. Banks don't care. BrokeToBuild owns that window. Every product, every tool, every community serves one person at one stage of that 7 year journey.</div>
+  </div>
+
+  <div class="h3">The user journey across 7 years</div>
+  <div style="display:flex;gap:0;margin:12px 0;flex-wrap:nowrap;overflow-x:auto">
+    <div class="us-box" style="background:#EEEDFE22">
+      <div class="us-age">18-19</div>
+      <div class="us-label">Broke student</div>
+      <div class="us-label">asks parents</div>
+    </div>
+    <div class="arrow-col">→</div>
+    <div class="us-box" style="background:#E1F5EE22">
+      <div class="us-age">19-20</div>
+      <div class="us-label">First earner</div>
+      <div class="us-label">₹3-10K/mo</div>
+    </div>
+    <div class="arrow-col">→</div>
+    <div class="us-box" style="background:#FAEEDA22">
+      <div class="us-age">20-22</div>
+      <div class="us-label">Side builder</div>
+      <div class="us-label">₹10-50K/mo</div>
+    </div>
+    <div class="arrow-col">→</div>
+    <div class="us-box" style="background:#FAECE722">
+      <div class="us-age">22-23</div>
+      <div class="us-label">Graduated</div>
+      <div class="us-label">job or startup</div>
+    </div>
+    <div class="arrow-col">→</div>
+    <div class="us-box" style="background:#E6F1FB22">
+      <div class="us-age">23-25</div>
+      <div class="us-label">Independent</div>
+      <div class="us-label">building wealth</div>
+    </div>
+  </div>
+
+  <div class="p">BrokeToBuild has a product for every single stage. The user never needs to leave. They grow — the platform grows with them.</div>
+
+  <div class="divider"></div>
+  <div class="h3">Who it's for — expanded</div>
+  <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">Engineering / degree students with backlogs, gaps, year backs — the core audience. You.</div></div>
+  <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">Dropouts and self-taught people — no degree, no roadmap, tons of potential</div></div>
+  <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Fresh graduates in their first job — earning but still financially clueless</div></div>
+  <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">Young professionals 23-25 — want to build something on the side, don't know how</div></div>
+</div>
+
+<div class="panel" id="panel-products">
+  <div class="h2">Every product layer — what gets built</div>
+
+  <div class="product-card">
+    <div class="product-head">
+      <div class="product-title">Layer 1 — Learn (content platform)</div>
+      <span class="badge badge-purple">Launch first</span>
+    </div>
+    <div class="p">The 4 modules — Mindset, Earn, Save, Build. Free entry, paid depth. This is the hook that brings everyone in and funds everything else.</div>
+    <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">Short lessons — 5-10 min each. No fluff. India-specific examples and numbers.</div></div>
+    <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">Weekly new content — stays fresh, keeps users coming back</div></div>
+    <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">Guest stories — real students who made it, raw and honest</div></div>
+    <div style="margin-top:8px"><span class="pill">Notion</span><span class="pill">Framer</span><span class="pill">Gumroad</span></div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-head">
+      <div class="product-title">Layer 2 — Community (the real engine)</div>
+      <span class="badge badge-green">Launch month 1</span>
+    </div>
+    <div class="p">Where users meet each other, share wins, ask questions, find accountability partners. The community IS the product for many people — not the content.</div>
+    <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">Free tier: WhatsApp/Discord — weekly challenges, wins board, peer support</div></div>
+    <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">Paid tier: Monthly cohort — 20 students, live sessions, accountability groups, ₹999/month</div></div>
+    <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">City chapters eventually — Bangalore first, then Delhi, Mumbai, Hyderabad</div></div>
+    <div style="margin-top:8px"><span class="pill">WhatsApp</span><span class="pill">Discord</span><span class="pill">Zoom</span></div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-head">
+      <div class="product-title">Layer 3 — Tools (where it gets powerful)</div>
+      <span class="badge badge-amber">Month 3-4</span>
+    </div>
+    <div class="p">Free AI-powered tools that solve daily student money problems. Tools bring in massive traffic from Google. Users discover the platform through the tools.</div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Student Budget Calculator — enter your monthly allowance, get a real budget in 2 min</div></div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Earning Track Finder — quiz that recommends your best earning path based on skills + time</div></div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Side Income Estimator — "if I tutor 3 hours/week at ₹200/hr, here's my monthly projection"</div></div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">First Investment Calculator — ₹500/month in mutual funds, here's what it looks like in 5 years</div></div>
+    <div style="margin-top:8px"><span class="pill">Built in Framer</span><span class="pill">No-code</span><span class="pill">SEO traffic</span></div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-head">
+      <div class="product-title">Layer 4 — Marketplace (the big one)</div>
+      <span class="badge badge-coral">Month 6+</span>
+    </div>
+    <div class="p">Students who've completed the program and are earning can list their services here. Clients come to BrokeToBuild specifically to hire vetted, trained young talent.</div>
+    <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">Student service listings — tutoring, content, no-code builds, design, social media</div></div>
+    <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">Verified by BrokeToBuild badge — only students who've completed the earn module</div></div>
+    <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">BrokeToBuild takes 8-10% commission per transaction</div></div>
+    <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">Clients trust the platform because every student on it has been trained by you</div></div>
+    <div style="margin-top:8px"><span class="pill">Marketplace</span><span class="pill">Razorpay</span><span class="pill">Verified talent</span></div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-head">
+      <div class="product-title">Layer 5 — BrokeToBuild Pro (subscription)</div>
+      <span class="badge badge-blue">Month 8+</span>
+    </div>
+    <div class="p">Monthly subscription for users who want everything — all courses, priority community, tools, marketplace access, monthly live session with you.</div>
+    <div class="row"><div class="dot" style="background:#185FA5"></div><div class="p" style="margin:0">₹499/month — all content unlocked, tools, community, monthly group call</div></div>
+    <div class="row"><div class="dot" style="background:#185FA5"></div><div class="p" style="margin:0">Annual plan ₹3,999 — saves ₹2K, better LTV for you</div></div>
+    <div class="row"><div class="dot" style="background:#185FA5"></div><div class="p" style="margin:0">1000 subscribers = ₹5L/month recurring. That's the milestone.</div></div>
+    <div style="margin-top:8px"><span class="pill">Recurring revenue</span><span class="pill">Razorpay subscriptions</span></div>
+  </div>
+</div>
+
+<div class="panel" id="panel-revenue">
+  <div class="h2">How BrokeToBuild makes money — every stream</div>
+
+  <div class="rev-row">
+    <div class="rev-card">
+      <div class="rev-label">Stream 1</div>
+      <div class="rev-val">Course sales</div>
+      <div class="rev-sub">₹299-999 per module. 100 sales/month = ₹30-50K</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-label">Stream 2</div>
+      <div class="rev-val">Cohort fees</div>
+      <div class="rev-sub">₹999/month × 20 students = ₹20K/cohort</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-label">Stream 3</div>
+      <div class="rev-val">Pro subscription</div>
+      <div class="rev-sub">₹499/month. 1000 users = ₹5L MRR</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-label">Stream 4</div>
+      <div class="rev-val">Marketplace cut</div>
+      <div class="rev-sub">8-10% of every student service sold</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-label">Stream 5</div>
+      <div class="rev-val">Brand deals</div>
+      <div class="rev-sub">Fintech apps, edtech, student tools pay to reach your audience</div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-label">Stream 6</div>
+      <div class="rev-val">Affiliate income</div>
+      <div class="rev-sub">Recommend tools you use — Framer, Notion, Zerodha — earn per signup</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="h3">Revenue milestones — realistic targets</div>
+
+  <div class="card" style="padding:12px 14px;margin-bottom:8px">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div><div style="font-size:13px;font-weight:500;color:var(--color-text-primary)">Month 1-2</div><div class="p" style="margin:3px 0 0">First 50 users. First ₹5-10K from course sales.</div></div>
+      <span class="badge badge-green">Proof</span>
+    </div>
+  </div>
+  <div class="card" style="padding:12px 14px;margin-bottom:8px">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div><div style="font-size:13px;font-weight:500;color:var(--color-text-primary)">Month 3-4</div><div class="p" style="margin:3px 0 0">500 users. First cohort running. ₹30-50K/month.</div></div>
+      <span class="badge badge-amber">Momentum</span>
+    </div>
+  </div>
+  <div class="card" style="padding:12px 14px;margin-bottom:8px">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div><div style="font-size:13px;font-weight:500;color:var(--color-text-primary)">Month 6</div><div class="p" style="margin:3px 0 0">2000 users. Marketplace live. ₹1L/month.</div></div>
+      <span class="badge badge-purple">Independence</span>
+    </div>
+  </div>
+  <div class="card" style="padding:12px 14px;margin-bottom:8px">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div><div style="font-size:13px;font-weight:500;color:var(--color-text-primary)">Month 12</div><div class="p" style="margin:3px 0 0">10,000 users. Pro subscription live. ₹3-5L/month.</div></div>
+      <span class="badge badge-coral">Scale</span>
+    </div>
+  </div>
+</div>
+
+<div class="panel" id="panel-phases">
+  <div class="h2">How to build this — phase by phase</div>
+
+  <div class="phase">
+    <div class="phase-head">
+      <div class="phase-title">Phase 1 — Validate (Week 1-2)</div>
+      <span class="badge badge-purple">Right now</span>
+    </div>
+    <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">Write Module 1 in Notion. 6 lessons. Your real story. Share in 5 college WhatsApp groups.</div></div>
+    <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">Get 50 people to read it. Ask 10 of them: "Would you pay ₹299 for the full earning guide?"</div></div>
+    <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">If 3+ say yes — you have validation. Build Module 2 immediately.</div></div>
+    <div class="row"><div class="dot" style="background:#7F77DD"></div><div class="p" style="margin:0">Register broketobuild.com or .in on Namecheap today.</div></div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-head">
+      <div class="phase-title">Phase 2 — First revenue (Week 3-4)</div>
+      <span class="badge badge-green">Week 3</span>
+    </div>
+    <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">Module 2 on Gumroad for ₹299. Share to your 50-person list.</div></div>
+    <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">Start Instagram page — post your own earning journey daily. 1 post/day. Raw, honest.</div></div>
+    <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">Open free WhatsApp community — "BrokeToBuild Community." Invite your 50 readers first.</div></div>
+    <div class="row"><div class="dot" style="background:#1D9E75"></div><div class="p" style="margin:0">Goal: ₹3000 in the bank from your own platform. Screenshot it.</div></div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-head">
+      <div class="phase-title">Phase 3 — Build the site (Week 4-6)</div>
+      <span class="badge badge-amber">Month 1-2</span>
+    </div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Build Framer site — Home, Learn, Earn Tracks, Stories, Community, About pages.</div></div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Add the earning track quiz as a free tool — biggest traffic driver.</div></div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Connect Razorpay for payments. Move off Gumroad to your own site.</div></div>
+    <div class="row"><div class="dot" style="background:#BA7517"></div><div class="p" style="margin:0">Launch properly — post everywhere, DM 100 students personally.</div></div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-head">
+      <div class="phase-title">Phase 4 — Launch tools + cohort (Month 3-4)</div>
+      <span class="badge badge-coral">Month 3</span>
+    </div>
+    <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">Build the 4 free tools — budget calculator, track finder, income estimator, investment calculator.</div></div>
+    <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">Run first paid cohort — 20 students, ₹999/month, 4 weeks. Do it manually first, don't automate.</div></div>
+    <div class="row"><div class="dot" style="background:#D85A30"></div><div class="p" style="margin:0">Collect 10 student success stories with real numbers. These become your best marketing.</div></div>
+  </div>
+
+  <div class="phase">
+    <div class="phase-head">
+      <div class="phase-title">Phase 5 — Marketplace + Pro (Month 6+)</div>
+      <span class="badge badge-blue">Month 6</span>
+    </div>
+    <div class="row"><div class="dot" style="background:#185FA5"></div><div class="p" style="margin:0">Open marketplace — students list services, clients hire them, you take 8-10% cut.</div></div>
+    <div class="row"><div class="dot" style="background:#185FA5"></div><div class="p" style="margin:0">Launch Pro subscription at ₹499/month. Email your entire user base.</div></div>
+    <div class="row"><div class="dot" style="background:#185FA5"></div><div class="p" style="margin:0">By this point you have 2000+ users, recurring revenue, and a real business.</div></div>
+  </div>
+</div>
+
+<div class="panel" id="panel-moat">
+  <div class="h2">Why BrokeToBuild wins — the moat</div>
+  <p class="p">A moat is what makes you impossible to copy even when someone bigger tries. Here's yours.</p>
+
+  <div class="card" style="border-color:#7F77DD">
+    <div style="font-size:14px;font-weight:500;color:var(--color-text-primary);margin-bottom:8px">Moat 1 — Your story is the product</div>
+    <div class="p" style="margin:0">Year back. 10 backlogs. Lost friends. Asking dad for money. No VC-funded startup can fake that. No IIT dropout can claim it. You are the only person who can tell this story authentically — and that story is what makes students trust you over every other platform.</div>
+  </div>
+
+  <div class="card" style="border-color:#1D9E75">
+    <div style="font-size:14px;font-weight:500;color:var(--color-text-primary);margin-bottom:8px">Moat 2 — Community compounds</div>
+    <div class="p" style="margin:0">Every student who earns their first ₹10K through BrokeToBuild becomes a walking advertisement. They tell friends, post on Instagram, come back for the next level. Community platforms get stronger with every user — unlike content sites which just get bigger.</div>
+  </div>
+
+  <div class="card" style="border-color:#BA7517">
+    <div style="font-size:14px;font-weight:500;color:var(--color-text-primary);margin-bottom:8px">Moat 3 — Marketplace creates lock-in</div>
+    <div class="p" style="margin:0">Once students are earning through the BrokeToBuild marketplace, they won't leave. Their income depends on the platform. That's the strongest retention mechanism that exists.</div>
+  </div>
+
+  <div class="card" style="border-color:#D85A30">
+    <div style="font-size:14px;font-weight:500;color:var(--color-text-primary);margin-bottom:8px">Moat 4 — India-specific and age-specific</div>
+    <div class="p" style="margin:0">Every global competitor (Coursera, Udemy, even YouTube) is too generic. Every Indian competitor is either too academic or too corporate. The 18-25 broke-to-builder niche in India is completely empty. You get there first, you own it.</div>
+  </div>
+
+  <div class="card" style="border-color:#185FA5">
+    <div style="font-size:14px;font-weight:500;color:var(--color-text-primary);margin-bottom:8px">Moat 5 — You grow with your user</div>
+    <div class="p" style="margin:0">A student joins at 18 broke and dependent. By 25 they're financially independent and building something. BrokeToBuild was with them the whole way. That loyalty is worth more than any marketing budget. These users will pay for everything you ever launch.</div>
+  </div>
+
+  <button onclick="sendPrompt('Help me write the first lesson for BrokeToBuild — Module 1, Lesson 1')" style="font-size:13px;padding:8px 14px;border-radius:var(--border-radius-md);margin-top:4px">Write my first lesson now ↗</button>
+</div>
+</div>
+
+<script>
+function switchTab(id) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('panel-' + id).classList.add('active');
+}
+</script>

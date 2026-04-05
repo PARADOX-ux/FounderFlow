@@ -1,0 +1,18 @@
+{
+  "status": "commited",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://127.0.0.1:3001/",
+  "executionArgs": {
+    "projectName": "BrokeToBuild",
+    "projectPath": "Z:/BrokeToBuild",
+    "testIds": [],
+    "additionalInstruction": "CRITICAL: Navigate to '/' as the root. DO NOT prepend the local project path. Use port 3001. Validate Budget Calculator adding multiple rows and 'example@gmail.com' / 'password' login bypass.",
+    "serverMode": "development",
+    "envs": {
+      "API_KEY": "sk-user-cGfne5daJMZjIiALfvnAViMbcdXclY70FUWGUV5TPKDx0QOSQq-Emd1ARR9TuLQVE78YvruS5iX07vrgaOY0znhCBj3A_kuekHJyHuBChK_-RJFTSr3mNtydA5x1S8b242M"
+    }
+  },
+  "serverPort": 57068,
+  "proxy": "http://961fbc76-d706-4884-b2fd-893c60a24c29:ceKvATujGRid21kXiOwkGMm1feQ2KNlW@tun.testsprite.com:8080"
+}

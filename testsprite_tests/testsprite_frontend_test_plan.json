@@ -1,0 +1,352 @@
+[
+  {
+    "id": "TC001",
+    "title": "Authenticate with valid email and passphrase redirects to learning hub",
+    "description": "Verifies that submitting valid credentials starts a session and lands the user on the learning hub with primary content visible.",
+    "category": "User Authentication",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /login"
+      },
+      {
+        "type": "action",
+        "description": "Fill {{LOGIN_USER}} into the Grid ID (email) field"
+      },
+      {
+        "type": "action",
+        "description": "Fill {{LOGIN_PASSWORD}} into the Passphrase (password) field"
+      },
+      {
+        "type": "action",
+        "description": "Submit authentication credentials"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the user lands on the learning hub"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify educational hub content is displayed"
+      }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Authenticate using demo access redirects to learning hub",
+    "description": "Verifies that demo access can initialize a session and redirect to the learning hub with primary content visible.",
+    "category": "User Authentication",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /login"
+      },
+      {
+        "type": "action",
+        "description": "Click the demo access option to initialize a session"
+      },
+      {
+        "type": "action",
+        "description": "Submit authentication credentials for demo"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the user lands on the learning hub"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify educational hub content is displayed"
+      }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "Invalid passphrase shows authentication error and stays on login page",
+    "description": "Verifies that submitting an incorrect passphrase displays an authentication error and does not navigate away from the login page.",
+    "category": "User Authentication",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /login"
+      },
+      {
+        "type": "action",
+        "description": "Fill {{LOGIN_USER}} into the Grid ID (email) field"
+      },
+      {
+        "type": "action",
+        "description": "Fill invalid-password into the Passphrase (password) field"
+      },
+      {
+        "type": "action",
+        "description": "Submit authentication credentials"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify an authentication error is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the user remains on the login page"
+      }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Login page loads with primary authentication controls available",
+    "description": "Verifies the login page renders the required controls to start an authentication session.",
+    "category": "User Authentication",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /login"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify an email field is available"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify a passphrase field and a way to submit authentication are available"
+      }
+    ]
+  },
+  {
+    "id": "TC005",
+    "title": "Submitting empty credentials shows input guidance",
+    "description": "Verifies that attempting to submit without required fields shows validation or guidance and does not redirect away from login.",
+    "category": "User Authentication",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /login"
+      },
+      {
+        "type": "action",
+        "description": "Submit authentication credentials"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify input guidance or validation errors are visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the user remains on the login page"
+      }
+    ]
+  },
+  {
+    "id": "TC006",
+    "title": "Budget calculator ready-to-build verdict with positive monthly savings",
+    "description": "Verifies that entering inflow, expenses, and a custom expense row can produce a ready-to-build verdict with runway and monthly savings displayed.",
+    "category": "Budget Calculator",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /budget-calculator"
+      },
+      {
+        "type": "action",
+        "description": "Fill 5000 into the Monthly Capital Inflow field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 1000 into the Fixed Hardware Expenses field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 500 into the Variable Tools field"
+      },
+      {
+        "type": "action",
+        "description": "Click Add Custom Expense Row to add more expenses"
+      },
+      {
+        "type": "action",
+        "description": "Fill Custom ops into the custom expense name field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 300 into the custom expense amount field"
+      },
+      {
+        "type": "action",
+        "description": "Click Execute Calculation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the verdict indicates READY TO BUILD"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify runway and monthly savings are displayed"
+      }
+    ]
+  },
+  {
+    "id": "TC007",
+    "title": "Budget calculator critical deficit verdict with expenses exceeding inflow",
+    "description": "Verifies that entering expenses higher than inflow produces a critical deficit verdict with deficit guidance displayed.",
+    "category": "Budget Calculator",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /budget-calculator"
+      },
+      {
+        "type": "action",
+        "description": "Fill 2000 into the Monthly Capital Inflow field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 2500 into the Fixed Hardware Expenses field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 800 into the Variable Tools field"
+      },
+      {
+        "type": "action",
+        "description": "Click Execute Calculation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify the verdict indicates CRITICAL DEFICIT"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify deficit guidance is displayed"
+      }
+    ]
+  },
+  {
+    "id": "TC008",
+    "title": "Budget calculator validation when required numeric fields are empty",
+    "description": "Verifies that executing calculation with missing numeric inputs shows validation and does not produce a positive runway result.",
+    "category": "Budget Calculator",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /budget-calculator"
+      },
+      {
+        "type": "action",
+        "description": "Click Execute Calculation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify a validation error or input guidance is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify no positive runway is displayed"
+      }
+    ]
+  },
+  {
+    "id": "TC009",
+    "title": "Budget calculator rejects invalid numeric input",
+    "description": "Verifies that entering invalid values into numeric fields results in visible input guidance and prevents a valid calculation result.",
+    "category": "Budget Calculator",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /budget-calculator"
+      },
+      {
+        "type": "action",
+        "description": "Fill abc into the Monthly Capital Inflow field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 100 into the Fixed Hardware Expenses field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 50 into the Variable Tools field"
+      },
+      {
+        "type": "action",
+        "description": "Click Execute Calculation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify a validation error or input guidance is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify no calculation verdict is displayed"
+      }
+    ]
+  },
+  {
+    "id": "TC010",
+    "title": "Add multiple custom expense rows and calculate",
+    "description": "Verifies that multiple custom expense rows can be added and included in the calculation, producing a verdict and computed outputs.",
+    "category": "Budget Calculator",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /budget-calculator"
+      },
+      {
+        "type": "action",
+        "description": "Fill 6000 into the Monthly Capital Inflow field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 1500 into the Fixed Hardware Expenses field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 600 into the Variable Tools field"
+      },
+      {
+        "type": "action",
+        "description": "Click Add Custom Expense Row to add more expenses"
+      },
+      {
+        "type": "action",
+        "description": "Fill Contractors into the custom expense name field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 1200 into the custom expense amount field"
+      },
+      {
+        "type": "action",
+        "description": "Click Add Custom Expense Row to add more expenses"
+      },
+      {
+        "type": "action",
+        "description": "Fill Insurance into the custom expense name field"
+      },
+      {
+        "type": "action",
+        "description": "Fill 400 into the custom expense amount field"
+      },
+      {
+        "type": "action",
+        "description": "Click Execute Calculation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify a calculation verdict is displayed"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify runway and monthly savings are displayed"
+      }
+    ]
+  }
+]
